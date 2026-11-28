@@ -1,45 +1,45 @@
-# 🎉 Initial commit.
-# ✨ Introduce new feature.
-# 🎨 Improve structure / format of the code.
-# 👔 Add or update business logic.
-# 🧵 Add or update code related to multithreading or concurrency.
-# 👽️ Update code due to external API changes.
+# 🎉 Initial commit
+# ✨ Introduce new feature
+# 🎨 Improve structure / format of the code
+# 👔 Add or update business logic
+# 🧵 Add or update code related to multithreading or concurrency
+# 👽️ Update code due to external API changes
 ### Documents ###
-# 📝 Add or update documentation.
-# 📄 Add or update license.
-# 💡 Add or update comments in source code.
+# 📝 Add or update documentation
+# 📄 Add or update license
+# 💡 Add or update comments in source code
 ### Fixes ###
 # ✏️ Fix typos
-# 🐛 Fix a bug.
-# 🩹 Simple fix for a non-critical issue.
-# 🔒️ Fix security or privacy issues.
-# 🚑️ Critical hotfix.
+# 🐛 Fix a bug
+# 🩹 Simple fix for a non-critical issue
+# 🔒️ Fix security or privacy issues
+# 🚑️ Critical hotfix
 ### Tests ###
-# 🧪 Add a failing test.
-# ✅ Add, update, or pass tests.
+# 🧪 Add a failing test
+# ✅ Add, update, or pass tests
 ### Updates ###
-# 🔖 Release / Version tags.
-# 🏷️ Add or update types.
+# 🔖 Release / Version tags
+# 🏷️ Add or update types
 ### Changes ###
-# ♻️ Refactor code.
-# 💥 Introduce breaking changes.
-# 🔊 Add or update logs.
-# 🔇 Remove logs.
-# 🔥 Remove code or files.
-# ⚰️ Remove dead code.
-# 🗑️ Deprecate code that needs to be cleaned up.
-# ⏪️ Revert changes.
-# 🔀 Merge branches.
+# ♻️ Refactor code
+# 💥 Introduce breaking changes
+# 🔊 Add or update logs
+# 🔇 Remove logs
+# 🔥 Remove code or files
+# ⚰️ Remove dead code
+# 🗑️ Deprecate code that needs to be cleaned up
+# ⏪️ Revert changes
+# 🔀 Merge branches
 ### Dependencies ###
-# ⬆️ Upgrade dependencies.
-# ⬇️ Downgrade dependencies.
-# ➕ Add dependencies.
-# ➖ Remove dependencies.
-# 🔧 Add or update configuration files.
-# ⚡️ Improve performance.
+# ⬆️ Upgrade dependencies
+# ⬇️ Downgrade dependencies
+# ➕ Add dependencies
+# ➖ Remove dependencies
+# 🔧 Add or update configuration files
+# ⚡️ Improve performance
 ### Specials ###
-# 🙈 Add or update a `.gitignore` file.
-# 🚧 Work in progress.
+# 🙈 Add or update a `gitignore` file
+# 🚧 Work in progress
 
 # DESCRIPTION
 
